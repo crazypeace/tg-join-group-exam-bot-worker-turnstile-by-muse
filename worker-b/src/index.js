@@ -914,6 +914,9 @@ export default {
     if (url.pathname === "/api/verify" && request.method === "POST") {
       return handleApiVerify(request, env);
     }
+    if (url.pathname === "/auth/callback") {
+      return handleCallback(request, env, url);
+    }
     if (url.pathname === "/v") {
       return handleVerifyPage(request, env, url);
     }
